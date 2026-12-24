@@ -1,0 +1,195 @@
+{
+  "eos_id": "eos3wzy",
+  "slug": "qupkake",
+  "task": "Annotation",
+  "subtask": "Property calculation or prediction",
+  "ml_task": "regression",
+  "status": "extracted",
+  "caveat": "The 22 outputs are counts of sites per predicted pKa, not trained values. Stored: the 5,637 measured micro-pKa used for fine-tuning, without the acidic/basic type and site. The ChEMBL/CREST set used for pretraining is linked; its pKa values are predictions, not measurements.",
+  "licence_note": "The measured set comes from Baltruschat and Czodrowski (github.com/czodrowskilab/Machine-learning-meets-pKa, MIT), compiled from DataWarrior and ChEMBL 25; QupKake's repository is BSD-3-Clause. Licence values are copied from the October record and are under review.",
+  "label_origin": "measured",
+  "negatives": "none",
+  "training_subset": "superset",
+  "data_match": "close",
+  "endpoints": [
+    {
+      "name": "pka_acidic_0",
+      "status": "derived",
+      "reason_code": "aggregate",
+      "reason": "Number of atoms whose predicted acidic micro-pKa, averaged per site and rounded to the nearest integer (clipped to 0-10), equals 0 (postprocess.py). Computed from the site and pKa models; not trained on its own."
+    },
+    {
+      "name": "pka_acidic_1",
+      "status": "derived",
+      "reason_code": "aggregate",
+      "reason": "Number of atoms whose predicted acidic micro-pKa, averaged per site and rounded to the nearest integer (clipped to 0-10), equals 1 (postprocess.py). Computed from the site and pKa models; not trained on its own."
+    },
+    {
+      "name": "pka_acidic_2",
+      "status": "derived",
+      "reason_code": "aggregate",
+      "reason": "Number of atoms whose predicted acidic micro-pKa, averaged per site and rounded to the nearest integer (clipped to 0-10), equals 2 (postprocess.py). Computed from the site and pKa models; not trained on its own."
+    },
+    {
+      "name": "pka_acidic_3",
+      "status": "derived",
+      "reason_code": "aggregate",
+      "reason": "Number of atoms whose predicted acidic micro-pKa, averaged per site and rounded to the nearest integer (clipped to 0-10), equals 3 (postprocess.py). Computed from the site and pKa models; not trained on its own."
+    },
+    {
+      "name": "pka_acidic_4",
+      "status": "derived",
+      "reason_code": "aggregate",
+      "reason": "Number of atoms whose predicted acidic micro-pKa, averaged per site and rounded to the nearest integer (clipped to 0-10), equals 4 (postprocess.py). Computed from the site and pKa models; not trained on its own."
+    },
+    {
+      "name": "pka_acidic_5",
+      "status": "derived",
+      "reason_code": "aggregate",
+      "reason": "Number of atoms whose predicted acidic micro-pKa, averaged per site and rounded to the nearest integer (clipped to 0-10), equals 5 (postprocess.py). Computed from the site and pKa models; not trained on its own."
+    },
+    {
+      "name": "pka_acidic_6",
+      "status": "derived",
+      "reason_code": "aggregate",
+      "reason": "Number of atoms whose predicted acidic micro-pKa, averaged per site and rounded to the nearest integer (clipped to 0-10), equals 6 (postprocess.py). Computed from the site and pKa models; not trained on its own."
+    },
+    {
+      "name": "pka_acidic_7",
+      "status": "derived",
+      "reason_code": "aggregate",
+      "reason": "Number of atoms whose predicted acidic micro-pKa, averaged per site and rounded to the nearest integer (clipped to 0-10), equals 7 (postprocess.py). Computed from the site and pKa models; not trained on its own."
+    },
+    {
+      "name": "pka_acidic_8",
+      "status": "derived",
+      "reason_code": "aggregate",
+      "reason": "Number of atoms whose predicted acidic micro-pKa, averaged per site and rounded to the nearest integer (clipped to 0-10), equals 8 (postprocess.py). Computed from the site and pKa models; not trained on its own."
+    },
+    {
+      "name": "pka_acidic_9",
+      "status": "derived",
+      "reason_code": "aggregate",
+      "reason": "Number of atoms whose predicted acidic micro-pKa, averaged per site and rounded to the nearest integer (clipped to 0-10), equals 9 (postprocess.py). Computed from the site and pKa models; not trained on its own."
+    },
+    {
+      "name": "pka_acidic_10",
+      "status": "derived",
+      "reason_code": "aggregate",
+      "reason": "Number of atoms whose predicted acidic micro-pKa, averaged per site and rounded to the nearest integer (clipped to 0-10), equals 10 (postprocess.py). Computed from the site and pKa models; not trained on its own."
+    },
+    {
+      "name": "pka_basic_0",
+      "status": "derived",
+      "reason_code": "aggregate",
+      "reason": "Number of atoms whose predicted basic micro-pKa, averaged per site and rounded to the nearest integer (clipped to 0-10), equals 0 (postprocess.py). Computed from the site and pKa models; not trained on its own."
+    },
+    {
+      "name": "pka_basic_1",
+      "status": "derived",
+      "reason_code": "aggregate",
+      "reason": "Number of atoms whose predicted basic micro-pKa, averaged per site and rounded to the nearest integer (clipped to 0-10), equals 1 (postprocess.py). Computed from the site and pKa models; not trained on its own."
+    },
+    {
+      "name": "pka_basic_2",
+      "status": "derived",
+      "reason_code": "aggregate",
+      "reason": "Number of atoms whose predicted basic micro-pKa, averaged per site and rounded to the nearest integer (clipped to 0-10), equals 2 (postprocess.py). Computed from the site and pKa models; not trained on its own."
+    },
+    {
+      "name": "pka_basic_3",
+      "status": "derived",
+      "reason_code": "aggregate",
+      "reason": "Number of atoms whose predicted basic micro-pKa, averaged per site and rounded to the nearest integer (clipped to 0-10), equals 3 (postprocess.py). Computed from the site and pKa models; not trained on its own."
+    },
+    {
+      "name": "pka_basic_4",
+      "status": "derived",
+      "reason_code": "aggregate",
+      "reason": "Number of atoms whose predicted basic micro-pKa, averaged per site and rounded to the nearest integer (clipped to 0-10), equals 4 (postprocess.py). Computed from the site and pKa models; not trained on its own."
+    },
+    {
+      "name": "pka_basic_5",
+      "status": "derived",
+      "reason_code": "aggregate",
+      "reason": "Number of atoms whose predicted basic micro-pKa, averaged per site and rounded to the nearest integer (clipped to 0-10), equals 5 (postprocess.py). Computed from the site and pKa models; not trained on its own."
+    },
+    {
+      "name": "pka_basic_6",
+      "status": "derived",
+      "reason_code": "aggregate",
+      "reason": "Number of atoms whose predicted basic micro-pKa, averaged per site and rounded to the nearest integer (clipped to 0-10), equals 6 (postprocess.py). Computed from the site and pKa models; not trained on its own."
+    },
+    {
+      "name": "pka_basic_7",
+      "status": "derived",
+      "reason_code": "aggregate",
+      "reason": "Number of atoms whose predicted basic micro-pKa, averaged per site and rounded to the nearest integer (clipped to 0-10), equals 7 (postprocess.py). Computed from the site and pKa models; not trained on its own."
+    },
+    {
+      "name": "pka_basic_8",
+      "status": "derived",
+      "reason_code": "aggregate",
+      "reason": "Number of atoms whose predicted basic micro-pKa, averaged per site and rounded to the nearest integer (clipped to 0-10), equals 8 (postprocess.py). Computed from the site and pKa models; not trained on its own."
+    },
+    {
+      "name": "pka_basic_9",
+      "status": "derived",
+      "reason_code": "aggregate",
+      "reason": "Number of atoms whose predicted basic micro-pKa, averaged per site and rounded to the nearest integer (clipped to 0-10), equals 9 (postprocess.py). Computed from the site and pKa models; not trained on its own."
+    },
+    {
+      "name": "pka_basic_10",
+      "status": "derived",
+      "reason_code": "aggregate",
+      "reason": "Number of atoms whose predicted basic micro-pKa, averaged per site and rounded to the nearest integer (clipped to 0-10), equals 10 (postprocess.py). Computed from the site and pKa models; not trained on its own."
+    }
+  ],
+  "libraries": [
+    {
+      "name": "qupkake-experimental-pka",
+      "status": "stored",
+      "dataset_role": "fine-tuning",
+      "dataset": "QupKake experimental micro-pKa set (exp_training_data.sdf, 2023)",
+      "file": "data/pka.csv",
+      "n_rows": 5637,
+      "label_type": "continuous",
+      "label_rule": "micro-pKa (one row per measured site, acidic or basic; type and site not in this file)",
+      "n_excluded": 0,
+      "n_dropped": 0,
+      "n_unparseable_smiles": 3,
+      "source": "https://github.com/hutchisonlab/QupKake/blob/ceb4d99c2de3b9a314395c561db65a69a2b1392a/data/exp_training_data.sdf",
+      "dataset_url": "https://github.com/hutchisonlab/QupKake/tree/ceb4d99c2de3b9a314395c561db65a69a2b1392a/data",
+      "source_key": "SDF field pKa",
+      "data_license": "CC-BY-4.0",
+      "data_license_source": "https://doi.org/10.1021/acs.jctc.4c00328",
+      "data_license_basis": "paper-license",
+      "evidence": "Paper (PMC11325546): fine-tuned on the 5,637 experimental micro-pKa values, random 80:20 train/validation split, no indices released; stored pka.csv matches the SDF (canonical SMILES and pKa) apart from 3 records RDKit 2026.03.3 cannot parse",
+      "confidence": "high",
+      "note": "8 molecules have two measured sites and appear twice (5,629 unique SMILES). About 80% of the rows (about 4,510) trained the weights; the exact rows are not published."
+    },
+    {
+      "name": "qupkake-chembl-crest",
+      "status": "pointer",
+      "dataset_role": "supervised-pretraining",
+      "dataset": "QupKake ChEMBL/CREST set (chembl_crest_combined_set.csv.gz, 2023)",
+      "n_compounds": 1551870,
+      "reason_code": "public_dataset",
+      "reason": "Public file in the authors' repository (38 MB compressed), used to train the site models and pretrain the pKa model.",
+      "dataset_url": "https://github.com/hutchisonlab/QupKake/blob/ceb4d99c2de3b9a314395c561db65a69a2b1392a/data/chembl_crest_combined_set.csv.gz",
+      "data_license": "NOASSERTION",
+      "data_license_basis": "unrecorded",
+      "evidence": "File downloaded and counted (1,551,870 rows; columns cx_most_apka, cx_most_bpka, crest_acidic_idx, crest_basic_idx)",
+      "confidence": "high",
+      "note": "Labels are pKa values predicted by ChemAxon and protonation sites computed with CREST, not measurements. n_compounds counts rows.",
+      "label_origin": "predicted",
+      "training_subset": "none",
+      "data_match": "none"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-21"
+  }
+}
